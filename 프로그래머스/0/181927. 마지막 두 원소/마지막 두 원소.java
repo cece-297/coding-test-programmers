@@ -10,7 +10,7 @@ class Solution {
             add = last*2;
         }
         int[] answer = Arrays.copyOf(num_list, num_list.length+1);
-        answer[num_list.length] = add;
+        answer[answer.length-1] = add;
         return answer;
     }
 }
